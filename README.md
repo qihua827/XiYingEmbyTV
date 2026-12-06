@@ -1,12 +1,45 @@
-# 希映 · XiYingEmbyTV
+<p align="center">
+  <img src="./assets/banner.png" alt="希映 · XI CINEMA" width="520" />
+</p>
 
-一款给 Android TV 与投影仪做的 Emby / Jellyfin 客户端。
+<h1 align="center">希映 · XiYingEmbyTV</h1>
+
+<p align="center">
+  一款给 Android TV 与投影仪做的 Emby / Jellyfin 客户端
+</p>
+
+---
 
 ## 为什么做这个
 
 原因很简单：最近 AI Token 额度比较充裕，加上自己买了个投影仪在家看片，总有些奇奇怪怪的小想法想按自己的习惯来，干脆顺手攒了一个更合自己脾气的客户端。
 
 目前肯定还有不少 Bug，不过我自己每天在投影仪上正常看电影、追剧、挂字幕刷弹幕已经完全没问题了，发出来给有同样需求的朋友一起用。
+
+## 界面预览
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./assets/preview_home.jpg" width="420" alt="首页" /><br/>
+      <sub>首页 · 继续观看与媒体库直达</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/preview_movies.jpg" width="420" alt="电影片库" /><br/>
+      <sub>电影片库 · 多维筛选海报墙</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/preview_shows.jpg" width="420" alt="剧集片库" /><br/>
+      <sub>剧集片库 · 追剧角标与状态筛选</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/preview_player.jpg" width="420" alt="播放界面" /><br/>
+      <sub>播放界面 · 选集 / 片头片尾 / 字幕 / 弹幕</sub>
+    </td>
+  </tr>
+</table>
 
 ## 主要功能
 
