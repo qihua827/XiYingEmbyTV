@@ -59,7 +59,7 @@
 
 ## 下载安装
 
-前往 **[Releases](../../releases/latest)** 下载最新版本 APK（需要 Android 8.0 及以上）：
+前往 **[Releases](../../releases/latest)** 下载最新版本 APK（支持 Android 6.0 及以上；Android 6 / 7 自动使用 Media3 + FFmpeg 内核，Android 8.0 及以上支持完整双内核）：
 
 | 安装包 | 适用设备 |
 | :--- | :--- |
