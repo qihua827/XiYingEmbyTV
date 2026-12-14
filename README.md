@@ -2,17 +2,18 @@
   <img src="./assets/banner.png" alt="希映 · XI CINEMA - Android TV Emby / Jellyfin 客户端" width="520" />
 </p>
 
-<h1 align="center">希映 · XI CINEMA（Android TV / 电视盒子 / 投影仪 Emby &amp; Jellyfin 客户端）</h1>
+<h1 align="center">希映 · XI CINEMA</h1>
 
 <p align="center">
-  <b>希于心，映于影。</b>一款免费、无广告的原生 Android TV / 电视盒子 / 投影仪 <b>Emby &amp; Jellyfin</b> 影院级播放器客户端
+  <b>希于心，映于影。</b><br/>
+  一款免费、无广告的原生 Android TV / 电视盒子 / 投影仪 <b>Emby &amp; Jellyfin</b> 影院级客户端
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/qihua827/XiYingEmbyTV?style=flat-square&label=最新版本&color=E5B55B" alt="Latest Release" /></a>
-  <a href="../../releases"><img src="https://img.shields.io/github/downloads/qihua827/XiYingEmbyTV/total?style=flat-square&label=总下载量&color=3B82F6" alt="Downloads" /></a>
-  <img src="https://img.shields.io/badge/Android%20TV-6.0%2B-34D399?style=flat-square" alt="Android 6.0+" />
-  <img src="https://img.shields.io/badge/内核-Media3%20%2B%20libmpv-8B5CF6?style=flat-square" alt="Dual Engine" />
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/qihua827/XiYingEmbyTV?style=flat-square&label=最新版本&color=18181B&labelColor=3F3F46" alt="Latest Release" /></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/qihua827/XiYingEmbyTV/total?style=flat-square&label=总下载量&color=2563EB" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/Android%20TV-6.0%2B-10B981?style=flat-square" alt="Android 6.0+" />
+  <img src="https://img.shields.io/badge/双内核-Media3%20%2B%20libmpv-6366F1?style=flat-square" alt="Dual Engine" />
   <a href="https://gitee.com/qihua827/XiYingEmbyTV/releases"><img src="https://img.shields.io/badge/国内高速镜像-Gitee%20Releases-C71D23?style=flat-square" alt="Gitee Mirror" /></a>
 </p>
 
@@ -23,35 +24,24 @@
   &nbsp;·&nbsp;
   <a href="#界面预览">界面预览</a>
   &nbsp;·&nbsp;
-  <a href="#核心功能亮点">核心亮点</a>
+  <a href="#功能全景">功能全景</a>
+  &nbsp;·&nbsp;
+  <a href="#遥控器操作指南">遥控快捷键</a>
   &nbsp;·&nbsp;
   <a href="../../issues">反馈与许愿</a>
 </p>
 
-> **English Summary**: **XI CINEMA (希映)** is a free, ad-free native **Emby & Jellyfin client for Android TV, TV Boxes, and Projectors** (Android 6.0+). Features dual playback engines (**Media3 + FFmpeg** & **libmpv** with Dolby Vision / HDR tone mapping & full ASS subtitle rendering), 60fps hardware-accelerated Danmaku (bullet comments), multi-server aggregation & multi-route latency probing, 302 cloud-drive direct stream optimization, dual subtitles, intro/outro skipping, and a zero-install LAN mobile web remote (scan QR to search, seek, control TV volume & manage servers).
+> **English Summary**: **XI CINEMA (希映)** is a free, ad-free native **Emby & Jellyfin client for Android TV, TV Boxes, and Projectors** (Android 6.0+). Version **v0.1.0** introduces a redesigned dark-cinema UI with 5-tier motion control, persistent local playback disk caching (512 MB – 4 GB), instant keyframe resume & 0ms detail/tab prefetching, dual playback engines (**Media3 + FFmpeg** & **libmpv** with Dolby Vision / HDR tone mapping & full ASS subtitle rendering), 60fps hardware-accelerated Danmaku, dual subtitles with online search, multi-server aggregation & multi-route failover, smart intro/outro skipping & next-episode preloading, and a zero-install LAN mobile web remote.
 
 ---
 
-## 为什么做这个
+## 写在前面
 
-原因很简单：最近 AI Token 额度比较充裕，加上自己买了个投影仪在家看片，总有些奇奇怪怪的小想法想按自己的习惯来，干脆顺手攒了一个更合自己脾气的 **Android TV / 投影仪 Emby & Jellyfin 客户端**。
+最初只是因为买了一台投影仪，想在客厅大屏上用自己最顺手的方式看 4K 电影、追剧、挂双字幕和刷弹幕，于是慢慢打磨出了 **希映 · XI CINEMA**。
 
-目前一定还有可以继续打磨的地方，不过我自己每天在投影仪上正常看 4K 电影、追剧、挂双字幕、刷弹幕、用手机扫码搜片已经非常顺手了，发出来给有同样需求的朋友一起免费用。
+从 `v0.1.0` 开始，应用完成了全站大屏视觉美学、设置体验、本地缓存与播放起播性能的全面升级。全免费、无广告，分享给同样在电视、盒子或投影仪上使用 Emby / Jellyfin 的朋友。
 
-> 如果你也觉得好用，欢迎顺手在右上角点一颗 **Star ⭐**，你的每一次 Star 和 Issue 反馈都是继续更新的最大动力！
-
----
-
-## 核心功能亮点
-
-- **免费无广告，原生大屏体验**：专为电视盒子与投影仪遥控器深度优化（方向键防跑焦、长按 / 菜单键直达操作、首页直达继续观看与媒体库分类），兼容 Android 6.0 及以上新旧电视与投影仪。
-- **Media3 + FFmpeg & libmpv 双播放内核**：默认硬解秒开 + 高级内核无缝切换 / 异常自动回退；完整支持 **杜比视界（Dolby Vision）/ HDR 色调映射**、**ASS/SSA 特效字幕**、多音轨与高码率 4K Remux 原盘。
-- **302 网盘直链 & 多服多线路**：同时支持 **Emby / Jellyfin**，支持多服务器聚合展示、单服多线路一键并发测速优选；针对 302 网盘直链做跳转缓存与抗断流优化，并支持同账号跨端观看进度 / 继续观看 / 已看状态实时同步。
-- **丝滑 60fps 原生弹幕**：自研硬件加速弹幕渲染，支持最多配置 5 个兼容 **弹弹play** API 的弹幕源（兼容 `danmu_api` / `misaka_danmu_server` 等自建服务），支持自动匹配与手动搜索，遥控器或手机扫码均可配置。
-- **全能字幕中心 & 主副双语字幕**：支持内封/外挂字幕、在线字幕搜索下载（支持 Emby 远端字幕、免费免 Key 迅雷字幕与可选 ASSRT）、**主副双字幕同时显示**，自由调节字号、HDR 防刺眼柔白亮度、底部位置与时间偏移。
-- **智能跳过片头片尾 & 追剧连播**：兼容 Emby / Jellyfin 章节与段落标记，支持自动或一键确认跳过片头/片尾、按当前时间快速标记整部剧、自动倒计时连播下一集。
-- **手机微信/浏览器扫码秒变遥控器**：局域网内扫码即连（无需手机装 App），支持 **手机打字搜片并按季/集推送播放**、实时拖动进度条、调节电视音量、切倍速、跳片头、开关弹幕、添加服务器与配置备份导入导出。
-- **分流代理 & 内置更新**：支持 HTTP / SOCKS5 分流代理（元数据/图片走代理，视频 302 直链直连跑满带宽），支持应用内一键检查与下载更新（优先国内 Gitee 镜像）。
+> 如果你也觉得顺手，欢迎点一颗右上角的 **Star ⭐**，你的每一次 Star 与 Issue 建议都是持续迭代的最大动力！
 
 ---
 
@@ -60,90 +50,148 @@
 <table>
   <tr>
     <td align="center">
-      <img src="./assets/preview_home.jpg" width="420" alt="希映首页 - 继续观看与媒体库直达" /><br/>
-      <sub>首页 · 继续观看与媒体库直达</sub>
+      <img src="./assets/preview_home.jpg" width="420" alt="希映首页 - 动态大银幕舞台、继续观看与媒体库直达" /><br/>
+      <sub><b>全新首页</b> · 动态大银幕舞台 / 继续观看 / 光学媒体库频道</sub>
     </td>
     <td align="center">
-      <img src="./assets/preview_movies.jpg" width="420" alt="希映电影片库 - 多维筛选海报墙" /><br/>
-      <sub>电影片库 · 多维筛选海报墙</sub>
+      <img src="./assets/preview_detail.jpg" width="420" alt="希映影片详情页 - 宽银幕剧照、ClearLogo 与演职员" /><br/>
+      <sub><b>杂志级详情页</b> · 宽银幕剧照 / 规格徽章 / 0ms 瞬开</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/preview_shows.jpg" width="420" alt="希映剧集片库 - 追剧角标与状态筛选" /><br/>
-      <sub>剧集片库 · 追剧角标与状态筛选</sub>
+      <img src="./assets/preview_movies.jpg" width="420" alt="希映电影片库 - 多维筛选与海报墙" /><br/>
+      <sub><b>电影片库</b> · 多维筛选 / 视图切换 / 固定首页栏目</sub>
     </td>
     <td align="center">
-      <img src="./assets/preview_player.jpg" width="420" alt="希映播放界面 - 选集、片头片尾、字幕与弹幕" /><br/>
-      <sub>播放界面 · 选集 / 片头片尾 / 字幕 / 弹幕</sub>
+      <img src="./assets/preview_shows.jpg" width="420" alt="希映剧集片库 - 未看集数角标与高清海报墙" /><br/>
+      <sub><b>剧集片库</b> · 未看集数角标 / 追剧状态筛选</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/preview_player.jpg" width="420" alt="希映影院播放界面 - 4K 画面、本地缓存进度条与无边界 OSD" /><br/>
+      <sub><b>无边界播放界面</b> · 本地缓存进度可视化 / 章节段落 / 极简控制栏</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/preview_settings.jpg" width="420" alt="希映设置中心 - 七大清晰分类与手机扫码配置" /><br/>
+      <sub><b>七大分类设置中心</b> · 智能条件折叠 / 精简步进微调 / 手机扫码配置</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/preview_remote.jpg" width="260" alt="希映手机扫码遥控 - 搜片点播与实时进度控制" /><br/>
-  <sub>手机扫码遥控 · 搜片选集点播 / 实时进度拖动 / 倍速 / 弹幕 / 电视音量</sub>
+  <img src="./assets/preview_remote.jpg" width="250" alt="希映手机扫码遥控 - 搜片点播与实时进度控制" /><br/>
+  <sub><b>免安装手机扫码遥控</b> · 微信/浏览器扫码即连，搜片选集点播 / 实时进度 / 倍速 / 弹幕 / 电视音量</sub>
 </p>
+
+---
+
+## 功能全景
+
+### 1. 影院级大屏视觉与流畅动效
+- **极简光学暗黑美学**：纯黑曜石影院画布搭配通透无框悬浮顶栏、动态大银幕首页舞台、宽银幕详情页与高辨识度纯白聚焦态，专为电视与投影仪大屏观感打造。
+- **五档界面动画效果**：支持 **自动 / 全开动画 / 少量动画 / 精简动画 / 关闭动画**，自动档按设备架构、内存与系统动画设置智能匹配，老旧电视也能丝滑流畅。
+- **零等待全站秒开架构**：详情页第 0 帧瞬时铺开剧照与片名，顶栏切换电影/剧集/媒体库命中缓存免转圈秒出，支持详情页与首页继续观看后台静默预热元数据与 302 网盘直链。
+
+### 2. 双播放内核与本地持久化缓存
+- **Media3 + FFmpeg & libmpv 旗舰双内核**：Media3 默认硬解起播快、低内存占用；libmpv 原生完整支持 **杜比视界（Dolby Vision）/ HDR 色调映射**、**ASS/SSA 特效字幕**与 60GB+ 高码率 4K Remux 原盘。支持杜比视界/ASS 自动切核、解码异常熔断自动回退与单影片内核记忆。
+- **本地持久化播放缓存（512 MB – 4 GB）**：视频、字幕与弹幕共享可配置磁盘空间并自动 LRU 淘汰，进度条实时展示本地缓存覆盖段与已缓存体积；自动优先落盘索引区并启用双内核关键帧秒开，已缓存大片重开与拖动回看几乎瞬时出画。
+- **精细化影音体验**：支持 Android 11+ 视频帧率自动匹配、Emby 进度缩略图预览（自动回退章节图）、多版本影片默认画质偏好，以及按剧集自动记忆画面比例、播放倍速、音轨与主副字幕。
+
+### 3. Emby & Jellyfin 双协议、多服聚合与 302 网盘专优
+- **多服务器聚合 & 跨服选源**：同时支持 Emby 与 Jellyfin（含无密码账号），支持多服务器合并首页与跨服聚合搜片，同片智能聚合、跨服切换片源清晰可控。
+- **多线路并发测速与自动容灾**：单服务器支持配置多条备用线路并一键并发测速优选；播放遭遇网络故障时自动验证可用备用线路并临时切换恢复，不覆盖默认配置。
+- **302 网盘直链 & 分流代理**：内置 HTTP / SOCKS5 分流代理（支持「仅元数据走代理」，海报与接口走代理而视频直链走本地宽带跑满速率）、302 直链缓存与 HTTP/1.1 抗断连开关。
+- **高度自由的片库与首页定制**：片库支持海报墙/紧凑列表切换与排序/状态/类型/年份/仅看 4K 多维筛选，可将任意筛选条件固定为首页专属栏目，并自由隐藏或调整首页栏目顺序。
+
+### 4. 沉浸式追剧管家
+- **多来源智能跳过片头片尾**：按「手动校正 → 服务端段落标记 → 内封章节 → IntroDB」优先级融合识别，支持自动跳过或一键确认跳过，跳过片尾精准保留彩蛋与下集预告。
+- **下一集提前预加载与灵活连播**：临近片尾提前静默预热下一集；支持「自动连播（可调倒计时）/ 播完暂停 / 单集循环」三选一、连续多集防挂机确认「还在看吗？」、播放中睡眠定时与断点智能回退。
+- **统一观看历史、新集提示与防剧透**：汇聚本机与各服务器近期观看历史（按今天/昨天/更早分组，支持按服筛选）；剧集库与收藏夹智能提示新增集数；未看剧集支持隐藏标题简介或剧照防剧透。
+
+### 5. 60fps 硬件加速弹幕 & 主副双语字幕中心
+- **60fps 硬件直绘弹幕引擎**：高帧率低开销渲染，支持配置最多 5 个兼容弹弹play API 的自建/公开弹幕源（兼容 `danmu_api` / `misaka_danmu_server` 等），自动匹配并记住同剧弹幕来源；支持屏蔽词、重复去重、纯数字/纯白/顶部/底部过滤及字号透明度微调。
+- **主副双字幕 & 多渠道在线字幕**：支持内封/外挂字幕与 **主副双字幕同时显示**；内置 Emby 远端字幕、免费免 Key 迅雷字幕及可选 ASSRT 在线搜字幕；支持 HDR 防刺眼柔白亮度、Android 10+ 字幕简繁转换、时间偏移与精简 4 键步进字号调节。
+
+### 6. 免安装手机扫码遥控 & 局域网配置
+- 局域网内用手机微信或浏览器扫码即可连接（5 分钟一次性配对，无需安装额外 App）。
+- **遥控观影**：手机键盘高速打字搜片并按季/集推送播放，实时拖动进度条、调节电视音量、切换倍速、跳片头、开关弹幕与切换下一集。
+- **大屏免打字配置**：在手机网页端轻松管理服务器多线路、弹幕源、代理设置，并支持全量配置 JSON 一键备份导出与导入恢复。
 
 ---
 
 ## 下载安装
 
-前往 **[GitHub Releases](../../releases/latest)** 或国内高速镜像 **[Gitee Releases](https://gitee.com/qihua827/XiYingEmbyTV/releases)** 下载最新版 APK（支持 Android 6.0 及以上；Android 6 / 7 自动使用 Media3 + FFmpeg 内核，Android 8.0 及以上支持完整双内核）：
+前往 **[GitHub Releases](../../releases/latest)** 或国内高速镜像 **[Gitee Releases](https://gitee.com/qihua827/XiYingEmbyTV/releases)** 下载对应架构的最新 APK（兼容 Android 6.0 及以上；Android 6 / 7 自动使用 Media3 + FFmpeg 内核，Android 8.0 及以上启用完整双内核）：
 
-| 安装包 | 适用设备 |
+| 安装包文件名 | 适用设备 |
 | :--- | :--- |
-| `app-armeabi-v7a-release-v*.apk` | 32 位设备（大部分电视、投影仪优先选这个） |
-| `app-arm64-v8a-release-v*.apk` | 64 位设备（较新的高端盒子、Shield TV、外贸盒子等） |
+| `app-arm64-v8a-release-v*.apk` | **64 位设备**（较新的电视盒子、Shield TV、外贸盒子、现代投影仪等优先选此包） |
+| `app-armeabi-v7a-release-v*.apk` | **32 位设备**（多数传统智能电视、老款盒子与 32 位系统投影仪选此包） |
 
-> 不确定设备架构的话，先装 `arm64-v8a`，提示不兼容再装 `armeabi-v7a` 即可。后续版本可在 App 设置页直接一键检测并覆盖升级。
+> **选包小贴士**：不确定设备位数时，建议先装 `arm64-v8a`，提示解析/架构不兼容再装 `armeabi-v7a`。安装后可在 **设置 → 关于与更新** 直接一键检测并覆盖升级（优先国内 Gitee 镜像）。
 
 ---
 
-## 快速上手
+## 遥控器操作指南
 
-1. 将对应架构的 APK 安装到电视、电视盒子或投影仪；
-2. 打开 **希映**，用遥控器或直接手机扫码添加你的 **Emby / Jellyfin** 服务器（支持备用多线路与无密码账号）；
-3. 观影时常用遥控快捷键：
-   - **短按 OK**：播放 / 暂停；**长按 OK**：临时高倍速快进；
-   - **左右键**：防抖快进 / 快退（长按渐进加速）；
-   - **下键**：直达选季选集 / 段落章节；**上键**：呼出完整控制栏；**菜单键**：直达播放设置；
-4. 需要弹幕或网络代理的，在设置页用遥控器或手机扫码填写即可生效。
+### 浏览界面
+- **顶部导航栏**：左右键丝滑切换「首页 / 电影 / 剧集 / 媒体库 / 搜索 / 服务器 / 设置」，按 **下键** 或再次按 **OK 键** 进入页面内容区。
+- **快捷操作菜单**：在任意影片、剧集或媒体库卡片上 **长按 OK 键** 或按 **菜单键（三横键）**，直达切换已看、移出继续观看、隐藏媒体库或从服务器删除（含二次确认）。
+- **分级返回**：滚入列表深处按 **返回键** 优先平滑回顶，首页再 **双击返回键** 安全退出应用。
+
+### 观影界面
+| 遥控按键 | 对应功能 |
+| :--- | :--- |
+| **短按 OK 键** | 播放 / 暂停（片头跳过提示亮起时，一键直跳片头） |
+| **长按 OK 键** | 临时高倍速快进（松手立即恢复原速，可在设置自定义 1.5x–3.0x） |
+| **左 / 右键** | 极速防抖快退 / 快进（长按渐进加速，松手即落关键帧） |
+| **下键** | 直达选季选集 / 章节段落面板 |
+| **上键** | 呼出完整无边界控制栏与进度条 |
+| **菜单键** | 直达播放侧边设置抽屉 |
+| **双击返回键** | 2.2 秒内连按两次安全退出播放器，防止误触 |
 
 ---
 
 ## 常见问题（FAQ）
 
 <details>
-<summary><b>Q：如何配置弹幕？自带弹幕源吗？</b></summary>
+<summary><b>Q：如何配置弹幕？应用自带弹幕源吗？</b></summary>
 
-应用内置 60fps 弹幕渲染引擎，但默认不包含私人弹幕源地址。你可以在设置页（或手机扫码控制台）填写任意兼容弹弹play v2 接口的自建或公开弹幕服务（如 `danmu_api`、`misaka_danmu_server` 等，最多支持 5 个源并行匹配）。
+应用内置 60fps 原生弹幕渲染引擎，默认不内置私人弹幕服务器。前往 **设置 → 弹幕设置**（或手机扫码配置页）添加任意兼容弹弹play v2 接口的自建或公开服务（如 `danmu_api`、`misaka_danmu_server` 等，最多支持 5 个源并行匹配）即可自动匹配弹幕。
 </details>
 
 <details>
-<summary><b>Q：播放杜比视界偏色或 ASS 字幕特效不显示怎么办？</b></summary>
+<summary><b>Q：播放杜比视界偏色或 ASS 动画字幕特效不显示怎么办？</b></summary>
 
-在播放界面按「菜单键」或「上键 → 切换内核」切到 **libmpv** 即可完整渲染 ASS 特效字幕与杜比视界/HDR 色调映射，也可在设置里开启「杜比视界自动切至 libmpv」。
+观影中按 **菜单键** 或 **上键 → 设置** 切换到 **libmpv** 内核即可原生渲染 ASS/SSA 完整特效字幕与杜比视界 / HDR 色调映射；也可在 **设置 → 播放与解码** 中开启「杜比视界影片自动切 libmpv」与「ASS/SSA 特效字幕自动切 libmpv」。
 </details>
 
 <details>
-<summary><b>Q：使用公益服或 302 网盘服时怎么配置代理速度最快？</b></summary>
+<summary><b>Q：使用 302 网盘服或公益服怎么配置代理体验最好？</b></summary>
 
-在设置页将代理模式设为 **「仅元数据走代理（METADATA_ONLY）」**：海报、片库和 302 入口走代理，拿到网盘直链后视频流直接走本地宽带直连，不消耗代理流量且能跑满带宽。
+前往 **设置 → 网络与缓存 → 代理分流模式**，推荐设为 **「仅元数据走代理」**：海报、片库浏览和 302 跳转入口走代理，拿到真实网盘直链后视频流直接走本地宽带直连，既省代理流量又能跑满宽带，配合本地播放缓存体验最佳。
+</details>
+
+<details>
+<summary><b>Q：老电视或低内存投影仪觉得动效偏重怎么办？</b></summary>
+
+前往 **设置 → 界面与动效 → 界面动画效果**，默认「自动」已按硬件智能分级，你也可以手动切换为 **「少量动画」「精简动画」** 或 **「关闭动画」**，同时在「播放前过渡画面」中选择「直接黑屏」获得最干脆的响应速度。
 </details>
 
 ---
 
 ## 反馈与许愿
 
-遇到 Bug、设备适配问题或者有想要的新功能，欢迎直接提 **[Issue](../../issues)**！  
-**如果提同一个功能的人很多，一定会认真考虑加上的！**（也可以给已有 Issue 点个 👍，或者点颗 **Star ⭐** 支持一下。）
+遇到 Bug、电视/盒子适配问题，或者有很想要的新功能，欢迎随时提 **[Issue](../../issues)**！  
+也可以给心仪的功能建议点个 👍，或者顺手点一颗 **Star ⭐** 支持持续更新。
 
 ---
 
 ## 请作者喝杯咖啡
 
-觉得好用的话，欢迎请作者喝杯咖啡：
+如果希映让你的客厅观影更愉快，欢迎请作者喝杯咖啡 ☕：
 
 <table>
   <tr>
