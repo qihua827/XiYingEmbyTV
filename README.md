@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/qihua827/XiYingEmbyTV?style=flat-square&label=最新版本&color=18181B&labelColor=3F3F46" alt="Latest Release" /></a>
+  <a href="https://github.com/qihua827/XiYingEmbyTV/releases/latest"><img src="https://img.shields.io/github/v/release/qihua827/XiYingEmbyTV?style=flat-square&label=最新版本&color=18181B&labelColor=3F3F46" alt="Latest Release" /></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/qihua827/XiYingEmbyTV/total?style=flat-square&label=总下载量&color=2563EB" alt="Downloads" /></a>
   <img src="https://img.shields.io/badge/Android%20TV-6.0%2B-10B981?style=flat-square" alt="Android 6.0+" />
   <img src="https://img.shields.io/badge/双内核-Media3%20%2B%20libmpv-6366F1?style=flat-square" alt="Dual Engine" />
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>立即下载 APK (GitHub)</b></a>
+  <a href="https://github.com/qihua827/XiYingEmbyTV/releases/latest"><b>立即下载 APK (GitHub)</b></a>
   &nbsp;·&nbsp;
   <a href="https://gitee.com/qihua827/XiYingEmbyTV/releases"><b>国内加速下载 (Gitee)</b></a>
   &nbsp;·&nbsp;
@@ -122,8 +122,10 @@
 - **60fps 硬件直绘弹幕引擎**：高帧率低开销渲染，支持配置最多 5 个兼容弹弹play API 的自建/公开弹幕源（兼容 `danmu_api` / `misaka_danmu_server` 等），自动匹配并记住同剧弹幕来源；支持屏蔽词、重复去重、纯数字/纯白/顶部/底部过滤及字号透明度微调。
 - **主副双字幕 & 多渠道在线字幕**：支持内封/外挂字幕与 **主副双字幕同时显示**；内置 Emby 远端字幕、免费免 Key 迅雷字幕及可选 ASSRT 在线搜字幕；支持 HDR 防刺眼柔白亮度、Android 10+ 字幕简繁转换、时间偏移与精简 4 键步进字号调节。
 
-### 6. 免安装手机扫码遥控 & 局域网配置
+### 6. 手机扫码遥控、私密听声与局域网配置
 - 局域网内用手机微信或浏览器扫码即可连接（无需安装额外 App），与电视端同源的影院暗黑质感与悬浮毛玻璃底栏。
+- **手机私密听声（试用）**　深夜看剧时，手机与电视连入同一局域网，在电视播放页打开「音轨」，扫码后点「开启手机听声」。电视自动静音，多台手机可以一起听。最后一台手机意外断开时，电视会暂停并保持静音。
+- **智能音量均衡**　可在电视或手机上选择原声、标准、强力或夜间模式。夜间模式可减小对白与大场面之间的音量差。音频直通或设备不支持时保留原声。
 - **沉浸观影全控**：宽银幕剧照实时呈现正在播放与预计播完时间，支持 **手指直接拖拽调节进度与电视音量**（同时保留静音与单格微调），手机底部弹层一键直选倍速、字幕、音轨、画面比例、切换播放内核与睡眠定时。
 - **待机直达续播 & 搜片配置**：电视空闲时手机直接展示继续观看列表一键唤醒开播；支持历史搜片胶囊、手机高速打字按季/集推送播放，以及服务器多线路、弹幕源、代理规则与全量配置 JSON 备份恢复。
 
@@ -131,14 +133,14 @@
 
 ## 下载安装
 
-前往 **[GitHub Releases](../../releases/latest)** 或国内高速镜像 **[Gitee Releases](https://gitee.com/qihua827/XiYingEmbyTV/releases)** 下载对应架构的最新 APK（兼容 Android 6.0 及以上；Android 6 / 7 自动使用 Media3 + FFmpeg 内核，Android 8.0 及以上启用完整双内核）：
+前往 **[GitHub Releases](https://github.com/qihua827/XiYingEmbyTV/releases/latest)** 或国内高速镜像 **[Gitee Releases](https://gitee.com/qihua827/XiYingEmbyTV/releases)** 下载对应架构的最新 APK（兼容 Android 6.0 及以上；Android 6 / 7 自动使用 Media3 + FFmpeg 内核，Android 8.0 及以上启用完整双内核）：
 
 | 安装包文件名 | 适用设备 |
 | :--- | :--- |
-| `app-arm64-v8a-release-v*.apk` | **64 位设备**（较新的电视盒子、Shield TV、外贸盒子、现代投影仪等优先选此包） |
-| `app-armeabi-v7a-release-v*.apk` | **32 位系统**（老款电视、盒子及使用 32 位系统的投影仪） |
+| `app-arm64-v8a-release-v*.apk` | **64 位 ARM 系统**（支持 `arm64-v8a` 的电视、盒子或投影仪） |
+| `app-armeabi-v7a-release-v*.apk` | **32 位 ARM 系统**（包括使用 32 位安卓系统的 64 位芯片设备） |
 
-> **选包小贴士**：不确定设备位数时，建议先装 `arm64-v8a`，若系统仅支持 32 位，请选择 `armeabi-v7a`。安装后可在 **设置 → 关于与更新** 直接一键检测并覆盖升级（优先国内 Gitee 镜像）。
+> **选包小贴士**：请按安卓系统位数选包。已安装希映的用户进入 **设置 → 关于与更新 → 检查更新**，应用会自动匹配安装包，优先使用国内 Gitee 镜像。
 
 ---
 
